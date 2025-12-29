@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=PyTheorem
+comment0.text=\n\ This\ code\ fins\ the\ hypotenuse\ of\ a\ triangle\ using\ pythagoream\ theorem\ \n\n\ Pushan\ Reddy\ Vutukur\n\ September\ 18\ 2025\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

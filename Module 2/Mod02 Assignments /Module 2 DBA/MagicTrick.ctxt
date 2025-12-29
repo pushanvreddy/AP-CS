@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=MagicTrick
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=firstInitial\ lastName\ originalRand\ step1\ step2\ step3\ step4
+comment2.target=void\ displayResults(java.lang.String,\ java.lang.String,\ int,\ int,\ int,\ int,\ int)
+numComments=3

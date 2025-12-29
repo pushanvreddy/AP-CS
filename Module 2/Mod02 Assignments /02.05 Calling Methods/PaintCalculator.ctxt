@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=PaintCalculator
+comment1.params=name
+comment1.target=void\ greeting(java.lang.String)
+comment2.params=length\ height
+comment2.target=int\ calcRoomArea(int,\ int)
+comment3.params=roomArea\ sqftPerGallon
+comment3.target=double\ calcPaint(int,\ int)
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=BuyF1Tickets
+comment1.params=numTickets\ ticketPrice
+comment1.target=double\ calcTotalPrice(int,\ double)
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+numComments=3
