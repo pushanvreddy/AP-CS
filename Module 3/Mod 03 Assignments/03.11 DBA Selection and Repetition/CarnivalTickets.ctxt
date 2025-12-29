@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=CarnivalTickets
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=name\ id\ price
+comment2.target=void\ printTicket(java.lang.String,\ java.lang.String,\ double)
+numComments=3

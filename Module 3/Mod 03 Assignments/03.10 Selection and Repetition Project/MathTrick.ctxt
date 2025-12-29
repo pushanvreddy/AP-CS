@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=MathTrick
+comment0.text=\n\ \n\ Pushan\ Reddy\ Vutukur\n\ October\ 10\ 2025\n\ \n\ This\ Math\ trick\ and\ many\ more\ can\ be\ found\ at\:\ http\://www.pleacher.com/handley/puzzles/mtricks.html\n\n
+comment1.params=
+comment1.target=int\ getRandomNum()
+comment2.params=num
+comment2.target=int\ reverseDigits(int)
+comment3.params=str
+comment3.target=java.lang.String\ replaceLtr(java.lang.String)
+comment4.params=str
+comment4.target=java.lang.String\ reverseString(java.lang.String)
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

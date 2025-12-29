@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=PlanetGravity
+comment0.text=\n\ Calculates\ the\ gravitational\ force\ on\ the\ planet\ Neptune\ \n\n\ Pushan\ Reddy\ Vutukur\n\ October\ 19\ 2025\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=void\ printHeader()
+comment3.params=mass\ radius
+comment3.target=double\ calculateGravity(double,\ double)
+comment4.params=planet\ diameter\ mass\ gravity
+comment4.target=void\ printPlanetData(java.lang.String,\ double,\ double,\ double)
+numComments=5

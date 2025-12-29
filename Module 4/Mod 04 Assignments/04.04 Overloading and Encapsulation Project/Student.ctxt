@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=Student
+comment0.text=\n\ The\ overloading\ and\ the\ encapsulation\ portion\ of\ the\ code\n\n\ Pushan\ Reddy\ Vutukur\ \ \n\ October\ 26\ 2025\n
+comment1.params=
+comment1.target=Student()
+comment10.params=
+comment10.target=double\ calcAverage()
+comment11.params=grade1\ grade2
+comment11.target=double\ calcAverage(int,\ int)
+comment2.params=name
+comment2.target=Student(java.lang.String)
+comment3.params=name\ grade1\ grade2
+comment3.target=Student(java.lang.String,\ int,\ int)
+comment4.params=
+comment4.target=java.lang.String\ getName()
+comment5.params=
+comment5.target=int\ getGrade1()
+comment6.params=
+comment6.target=int\ getGrade2()
+comment7.params=name
+comment7.target=void\ setName(java.lang.String)
+comment8.params=grade1
+comment8.target=void\ setGrade1(int)
+comment9.params=grade2
+comment9.target=void\ setGrade2(int)
+numComments=12

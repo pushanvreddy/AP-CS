@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Avatar
+comment0.text=\n\ Implementing\ constructor\ and\ methods\ for\ Avatar\n\n\ Pushan\ Reddy\ Vutukur\n\ November\ 7\ 2025\n
+comment1.params=aName\ aLevel
+comment1.target=Avatar(java.lang.String,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getName()
+comment3.params=newName
+comment3.target=void\ setName(java.lang.String)
+comment4.params=
+comment4.target=int\ getLevel()
+comment5.params=change
+comment5.target=void\ newLevel(int)
+numComments=6
