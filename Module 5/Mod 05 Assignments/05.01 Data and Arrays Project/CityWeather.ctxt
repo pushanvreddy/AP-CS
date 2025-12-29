@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=CityWeather
+comment0.text=\n\ City\ Weather\ object\ class\n\ \n\ Pushan\ Reddy\ Vutukur\n\ December\ 2\ 2025\n
+comment1.params=m\ t\ p
+comment1.target=CityWeather(java.lang.String[],\ double[],\ double[])
+comment2.params=
+comment2.target=java.lang.String[]\ getterMths()
+comment3.params=
+comment3.target=double[]\ getterTemp()
+comment4.params=
+comment4.target=double[]\ getterPrec()
+comment5.params=
+comment5.target=double\ calcAvgTemp()
+comment6.params=
+comment6.target=double\ calcTotalPrec()
+comment7.params=tempF
+comment7.target=double\ convertToC(double)
+comment8.params=inches
+comment8.target=double\ convertToCm(double)
+numComments=9

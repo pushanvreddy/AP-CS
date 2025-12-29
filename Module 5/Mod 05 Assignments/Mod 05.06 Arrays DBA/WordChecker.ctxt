@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=WordChecker
+comment0.text=\n\ Determine\ if\ the\ array\ contains\ the\ same\ number\ of\ words\ as\ a\ specified\ phrase\ by\ sending\ a\ count\ validation.\ \n\n\ Pushan\ Reddy\ Vutukur\n\ December\ 16\ 2025\n
+comment1.params=words\ numWords\ targetWord
+comment1.target=WordChecker(java.lang.String[],\ int,\ java.lang.String)
+comment2.params=
+comment2.target=boolean\ isWithin()
+comment3.params=
+comment3.target=boolean\ sameNumber()
+comment4.params=
+comment4.target=int\ totalChar()
+numComments=5

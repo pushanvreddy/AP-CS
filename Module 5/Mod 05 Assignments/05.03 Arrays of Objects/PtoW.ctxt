@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=PtoW
+comment0.text=\n\ Calculates\ the\ Power\ to\ Weight\ Ratio\n\n\ Pushan\ Reddy\ Vutukur\n\ 9\ December\ 2025\n
+comment1.params=m\ hp\ w
+comment1.target=PtoW(java.lang.String,\ int,\ double)
+comment2.params=
+comment2.target=java.lang.String\ getModel()
+comment3.params=
+comment3.target=int\ getHorsepower()
+comment4.params=
+comment4.target=double\ getWeight()
+comment5.params=
+comment5.target=double\ calcPToW()
+comment6.params=
+comment6.target=java.lang.String\ toString()
+numComments=7
